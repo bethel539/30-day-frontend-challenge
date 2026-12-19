@@ -1,0 +1,32 @@
+body{
+    background-color: #f4f7fb;
+    font-family: Roboto;
+
+}
+
+p{
+    color: black;
+    font-size: 16px;
+
+}
+
+h1{
+    color:  darkblue;
+}
+
+.card{
+background-color: whitesmoke;
+}
+
+#main-title{
+    font-family: Lora;
+}
+serif
+
+h1,h2,h3{
+    color: #0b2a6b;
+}
+
+nav a{
+    text-decoration: none;
+}
