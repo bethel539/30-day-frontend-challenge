@@ -1,0 +1,29 @@
+body{
+    color: brown;
+    font-family: 'Lucida Sans';
+    border-style: double;
+    border-color: aliceblue;
+}
+
+#title{
+    color: purple;
+}
+
+h1{
+    color: blue;
+}
+
+.heading{
+    color: green;
+}
+
+.heading{
+    color: purple;
+}
+/* Specificity Scores:
+h1 = 0,0,0,1
+.heading =  0,0,1,0
+#title = 0,1,0,0
+body = 0,0,0,1
+.box = 0,0,1,0
+*/
